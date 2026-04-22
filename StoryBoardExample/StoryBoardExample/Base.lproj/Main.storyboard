@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24128" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="Llc-aK-DHO">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24063"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Storyboard1-->
+        <scene sceneID="zLY-ZN-UmI">
+            <objects>
+                <viewControllerPlaceholder storyboardName="Storyboard1" id="5QI-te-a4S" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Item" id="Bhv-Gw-kf5"/>
+                </viewControllerPlaceholder>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="kB2-DQ-YAe" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="992" y="-27"/>
+        </scene>
+        <!--Tab Bar Controller-->
+        <scene sceneID="3li-d0-1L9">
+            <objects>
+                <tabBarController id="Llc-aK-DHO" sceneMemberID="viewController">
+                    <tabBar key="tabBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="sFf-0J-ShX">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="49"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </tabBar>
+                    <connections>
+                        <segue destination="5QI-te-a4S" kind="relationship" relationship="viewControllers" id="k1r-me-Luk"/>
+                        <segue destination="hPe-8i-cgs" kind="relationship" relationship="viewControllers" id="nmE-jE-VF6"/>
+                    </connections>
+                </tabBarController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="RUo-nf-q3E" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="172" y="112"/>
+        </scene>
+        <!--Storyboard2-->
+        <scene sceneID="zB2-Ph-yXh">
+            <objects>
+                <viewControllerPlaceholder storyboardName="Storyboard2" id="hPe-8i-cgs" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Item" id="Ms3-8u-ocV"/>
+                </viewControllerPlaceholder>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="q8q-4k-6NW" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1015" y="258"/>
+        </scene>
+    </scenes>
+</document>

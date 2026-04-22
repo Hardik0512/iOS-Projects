@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Image references" minToolsVersion="12.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="Google_Meet" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="ZT2-Se-rFE">
+                                <rect key="frame" x="0.0" y="118" width="393" height="666"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="AeP-fm-71F">
+                                        <rect key="frame" x="0.0" y="0.0" width="393" height="46.666666666666664"/>
+                                        <color key="backgroundColor" systemColor="scrollViewTexturedBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ez3-Kc-QVD">
+                                        <rect key="frame" x="0.0" y="56.666666666666686" width="393" height="532.66666666666652"/>
+                                        <subviews>
+                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="ivE-nl-ENm">
+                                                <rect key="frame" x="0.0" y="0.0" width="393" height="532.66666666666663"/>
+                                                <subviews>
+                                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="HfK-fT-HXO">
+                                                        <rect key="frame" x="0.0" y="0.0" width="393" height="266.33333333333331"/>
+                                                        <subviews>
+                                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="N1q-BR-cGV">
+                                                                <rect key="frame" x="0.0" y="0.0" width="191.66666666666666" height="266.33333333333331"/>
+                                                            </stackView>
+                                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="bMh-j2-mKM">
+                                                                <rect key="frame" x="201.66666666666663" y="0.0" width="191.33333333333337" height="266.33333333333331"/>
+                                                            </stackView>
+                                                        </subviews>
+                                                    </stackView>
+                                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="zNJ-ut-5hL">
+                                                        <rect key="frame" x="0.0" y="276.33333333333337" width="393" height="256.33333333333337"/>
+                                                        <subviews>
+                                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="Am0-GS-cYQ">
+                                                                <rect key="frame" x="0.0" y="0.0" width="191.66666666666666" height="256.33333333333331"/>
+                                                            </stackView>
+                                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="MHM-EG-BtP">
+                                                                <rect key="frame" x="201.66666666666663" y="0.0" width="191.33333333333337" height="256.33333333333331"/>
+                                                            </stackView>
+                                                        </subviews>
+                                                    </stackView>
+                                                </subviews>
+                                                <constraints>
+                                                    <constraint firstItem="HfK-fT-HXO" firstAttribute="height" secondItem="ivE-nl-ENm" secondAttribute="height" multiplier="0.5" id="23X-07-yjn"/>
+                                                </constraints>
+                                            </stackView>
+                                        </subviews>
+                                        <color key="backgroundColor" systemColor="scrollViewTexturedBackgroundColor"/>
+                                        <constraints>
+                                            <constraint firstAttribute="trailing" secondItem="ivE-nl-ENm" secondAttribute="trailing" id="0lc-oI-87r"/>
+                                            <constraint firstItem="ivE-nl-ENm" firstAttribute="leading" secondItem="ez3-Kc-QVD" secondAttribute="leading" id="HNe-mf-rS6"/>
+                                            <constraint firstItem="ivE-nl-ENm" firstAttribute="top" secondItem="ez3-Kc-QVD" secondAttribute="top" id="UzX-uH-MRY"/>
+                                            <constraint firstAttribute="bottom" secondItem="ivE-nl-ENm" secondAttribute="bottom" id="wnd-MS-EdU"/>
+                                        </constraints>
+                                    </view>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="EM3-hu-4tJ">
+                                        <rect key="frame" x="0.0" y="599.33333333333337" width="393" height="66.666666666666629"/>
+                                        <subviews>
+                                            <toolbar opaque="NO" clearsContextBeforeDrawing="NO" contentMode="scaleToFill" fixedFrame="YES" barStyle="blackTranslucent" translatesAutoresizingMaskIntoConstraints="NO" id="fQM-o0-Kup">
+                                                <rect key="frame" x="0.0" y="11" width="393" height="44"/>
+                                                <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES"/>
+                                                <items>
+                                                    <barButtonItem title="Item" image="video.fill" catalog="system" id="9gA-TZ-5Ym"/>
+                                                    <barButtonItem title="Item" id="ws5-vL-TfX">
+                                                        <imageReference key="image" image="microphone.fill" catalog="system" variableValue="0.80000000000000004"/>
+                                                    </barButtonItem>
+                                                </items>
+                                                <color key="barTintColor" red="0.086845022560370078" green="0.086845022560370078" blue="0.086845022560370078" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                            </toolbar>
+                                        </subviews>
+                                        <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.59737168874172186" colorSpace="custom" customColorSpace="displayP3"/>
+                                    </view>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="EM3-hu-4tJ" firstAttribute="height" secondItem="6Tk-OE-BBY" secondAttribute="height" multiplier="0.1" id="4rB-OX-oEy"/>
+                            <constraint firstItem="ZT2-Se-rFE" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="5xE-T8-2aK"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="ZT2-Se-rFE" secondAttribute="trailing" id="ems-qX-VfS"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="ZT2-Se-rFE" secondAttribute="bottom" id="kQy-aG-f7w"/>
+                            <constraint firstItem="ez3-Kc-QVD" firstAttribute="height" secondItem="6Tk-OE-BBY" secondAttribute="height" multiplier="0.8" id="nhH-Hb-pGu"/>
+                            <constraint firstItem="ZT2-Se-rFE" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="vFf-oK-ce0"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="134" y="4"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="microphone.fill" catalog="system" width="110" height="128"/>
+        <image name="video.fill" catalog="system" width="128" height="81"/>
+        <systemColor name="scrollViewTexturedBackgroundColor">
+            <color red="0.43529411764705883" green="0.44313725490196076" blue="0.47450980392156861" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

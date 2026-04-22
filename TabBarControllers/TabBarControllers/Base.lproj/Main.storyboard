@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="LWc-8g-CWl">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Image references" minToolsVersion="12.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Pink-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="PinkViewController" customModule="TabBarControllers" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemPinkColor"/>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Pink" image="p.square.fill" catalog="system" badgeValue="3" id="9Ed-hJ-4pf">
+                        <imageReference key="landscapeImage" image="p.square.fill" catalog="system"/>
+                    </tabBarItem>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-1589" y="920"/>
+        </scene>
+        <!--Green-->
+        <scene sceneID="BVe-6v-i6F">
+            <objects>
+                <viewController id="a68-Kd-02y" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Ui7-6s-3Gl">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="Xgd-Sg-w8E"/>
+                        <color key="backgroundColor" systemColor="systemGreenColor"/>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Green" landscapeImage="g.square.fill" catalog="system" id="3Nf-ef-PVa">
+                        <imageReference key="image" image="g.square.fill" catalog="system" variableValue="0.80000000000000004"/>
+                    </tabBarItem>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="zcd-ZR-1Qu" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-721" y="920"/>
+        </scene>
+        <!--Mist-->
+        <scene sceneID="xRD-eg-M6p">
+            <objects>
+                <viewController id="xd9-EO-n5a" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="NSb-5W-9WJ">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="Sbj-Gd-ZO6"/>
+                        <color key="backgroundColor" systemColor="systemMintColor"/>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Mist" image="m.square.fill" catalog="system" landscapeImage="m.square.fill" id="RLb-fH-ytL"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="69h-gC-MvI" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="120" y="920"/>
+        </scene>
+        <!--Orange-->
+        <scene sceneID="dCv-80-djV">
+            <objects>
+                <viewController id="upy-XL-Fbe" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="i14-jz-mpk">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="zOf-SQ-v2q"/>
+                        <color key="backgroundColor" systemColor="systemOrangeColor"/>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Orange" image="o.square.fill" catalog="system" landscapeImage="o.square.fill" id="59d-DX-P9b"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="msV-h1-6b6" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="978" y="920"/>
+        </scene>
+        <!--Gray-->
+        <scene sceneID="O4p-Lb-3L0">
+            <objects>
+                <viewController id="iM2-w2-BoG" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8A1-UZ-SMX">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="oRg-Bx-snU"/>
+                        <color key="backgroundColor" white="0.33333333333333331" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Gray" image="g.square.fill" catalog="system" landscapeImage="g.square.fill" id="cOE-C2-7yF"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="1YM-WF-BXx" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1799" y="920"/>
+        </scene>
+        <!--Item-->
+        <scene sceneID="nue-g0-vmH">
+            <objects>
+                <viewController id="eoG-eu-Rh4" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="POc-AO-C9e">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="aN4-c7-Dsa"/>
+                        <color key="backgroundColor" systemColor="systemPurpleColor"/>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Item" image="p.square.fill" catalog="system" landscapeImage="p.square.fill" id="SEb-Vy-sCJ"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="B11-X9-IQB" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2640" y="920"/>
+        </scene>
+        <!--Tab Bar Controller-->
+        <scene sceneID="cVM-Wu-Rcx">
+            <objects>
+                <tabBarController automaticallyAdjustsScrollViewInsets="NO" id="LWc-8g-CWl" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <tabBar key="tabBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="GC0-0v-0ZZ">
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <tabBarAppearance key="scrollEdgeAppearance"/>
+                    </tabBar>
+                    <connections>
+                        <segue destination="BYZ-38-t0r" kind="relationship" relationship="viewControllers" id="f6r-Fb-RHS"/>
+                        <segue destination="a68-Kd-02y" kind="relationship" relationship="viewControllers" id="mjp-55-0lN"/>
+                        <segue destination="xd9-EO-n5a" kind="relationship" relationship="viewControllers" id="zAW-ty-dgf"/>
+                        <segue destination="upy-XL-Fbe" kind="relationship" relationship="viewControllers" id="xLc-Xe-5H8"/>
+                        <segue destination="iM2-w2-BoG" kind="relationship" relationship="viewControllers" id="Jdc-rN-hDP"/>
+                        <segue destination="eoG-eu-Rh4" kind="relationship" relationship="viewControllers" id="pNw-Ep-PF9"/>
+                    </connections>
+                </tabBarController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="jBC-5M-Oaa" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="32.824427480916029" y="3.5211267605633805"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="g.square.fill" catalog="system" width="128" height="114"/>
+        <image name="g.square.fill" width="128" height="128"/>
+        <image name="m.square.fill" catalog="system" width="128" height="114"/>
+        <image name="o.square.fill" catalog="system" width="128" height="114"/>
+        <image name="p.square.fill" width="128" height="128"/>
+        <image name="p.square.fill" catalog="system" width="128" height="114"/>
+        <systemColor name="systemGreenColor">
+            <color red="0.20392156859999999" green="0.78039215689999997" blue="0.34901960780000002" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemMintColor">
+            <color red="0.0" green="0.78039215689999997" blue="0.74509803919999995" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemOrangeColor">
+            <color red="1" green="0.58431372550000005" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemPinkColor">
+            <color red="1" green="0.1764705882" blue="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemPurpleColor">
+            <color red="0.68627450980000004" green="0.32156862749999998" blue="0.87058823529999996" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
